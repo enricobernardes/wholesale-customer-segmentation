@@ -37,7 +37,7 @@ Clusterização (K-Means) de 440 clientes pelo gasto anual em 6 categorias de pr
 Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn
 
 ## Como rodar
-Abra `wholesale_customer_segmentation.ipynb` no Kaggle com o dataset acima anexado, ou no Jupyter ajustando o caminho do CSV.
+Abra `wholesale_customer_segmentation.ipynb` no Kaggle, no Google Colab ou no Jupyter e rode tudo. O notebook procura o CSV no Kaggle, no Colab (`/content`) ou na pasta do notebook; se não achar, baixa direto do repositório UCI.
 
 ---
 *Sintaxe com apoio da minha Caixa de Ferramentas e de IA; análise e conclusões são minhas.*
